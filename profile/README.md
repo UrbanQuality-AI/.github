@@ -98,7 +98,7 @@ Diagnostic attention-rollout and aesthetics-attribution panels comparing high- a
   <img src="images/attention_low_score_katowice.png" width="850" alt="DINOv2 attention and aesthetics attribution — lowest-scored frame">
 </p>
 
-The attribution maps show a **positive aesthetics signal** driven primarily by well-maintained urban greenery and street trees, contrasted with a **negative signal** over neglected facades, graffiti, and construction or repair zones[cite: 1, 2].
+The attribution maps show a **positive aesthetics signal** driven primarily by well-maintained urban greenery and street trees, contrasted with a **negative signal** over neglected facades, graffiti, and construction or repair zones.
 
 ---
 
@@ -129,7 +129,7 @@ Zoomed-in view of Downtown Los Angeles illustrating fine-grained intra-district 
   <img src="images/downtown_results.png" width="800" alt="Downtown Los Angeles spatial analysis — More Beautiful">
 </p>
 
-- Clear internal split between the maintained commercial/civic core and distressed pockets such as **Skid Row** and major freeway corridors[cite: 4]
+- Clear internal split between the maintained commercial/civic core and distressed pockets such as **Skid Row** and major freeway corridors
 
 ---
 
